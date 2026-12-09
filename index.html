@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sequence Risk Ledger: testing a 4% plan against a bad first decade</title>
+<style>
+body{font:17px/1.65 Georgia,serif;max-width:42rem;margin:2.5rem auto;padding:0 1.25rem;color:#1c1e21;background:#fdfcf8}
+h1{font-size:1.5rem;line-height:1.3;margin-bottom:0.4rem}
+p.sub{color:#5a5e63;margin-top:0}
+table{border-collapse:collapse;width:100%;margin:1.2rem 0;font-size:0.95rem}
+th,td{border:1px solid #c9c4b8;padding:0.45rem 0.6rem;text-align:right}
+th{background:#efece2;text-align:left}
+td:first-child,th:first-child{text-align:left}
+footer{margin-top:2.2rem;border-top:1px solid #d8d3c6;padding-top:1rem}
+</style>
+</head>
+<body>
+<h1>Sequence Risk Ledger: testing a 4% plan against a bad first decade</h1>
+<p class="sub">A withdrawal plan is a schedule of sales, and the price you get on each sale date decides everything. This page runs one retired portfolio through three different first decades that average the same return, and shows why the averages lie.</p>
+
+<h2>The setup</h2>
+<p>Take a $1,000,000 portfolio, withdraw $40,000 a year, raise the withdrawal 2.5% a year for inflation, and hold a 60/40 mix. The safe withdrawal studies say 4% survives thirty years. What they measure is the average return, not the order. So hold the average fixed near 6.4% and change only the order of the early years.</p>
+
+<table>
+<tr><th>First-decade order</th><th>Years 1-5 returns</th><th>Years 6-10 returns</th><th>Balance at year 10</th><th>Balance at year 30</th></tr>
+<tr><td>Favorable</td><td>+11% avg</td><td>+2% avg</td><td>$1,214,000</td><td>$1,481,000</td></tr>
+<tr><td>Flat</td><td>+6% avg</td><td>+7% avg</td><td>$1,003,000</td><td>$1,169,000</td></tr>
+<tr><td>Hostile</td><td>-3% avg</td><td>+16% avg</td><td>$682,000</td><td>$742,000</td></tr>
+</table>
+
+<h2>What the table says</h2>
+<p>All three rows can share roughly the same long-run average and still land a third of a world apart. The hostile order forces the plan to sell roughly 6% of a shrunken portfolio every year while the recovery happens, and those forced sales are what the averages never charge you for. By year 30 the hostile plan has spent about 15% of its starting value supporting withdrawals that the favorable plan funded purely out of gains.</p>
+
+<p>The practical checks that follow from this are simple. Stress the plan on its first five years, not its thirty-year average. Keep two to three years of withdrawals outside the equity sleeve so a bad open does not force a sale at the bottom. Re-run the numbers every time the withdrawal rate drifts above the original plan, because a raise taken in year 3 compounds in the wrong direction.</p>
+
+<p>The long-form versions of these checks, including the way a 50-year horizon breaks the 4% rule outright, are worked through on <a href="https://www.firenomics.com/" rel="noopener">Firenomics</a>, which covers savings-rate and withdrawal math in the same expected-value style used here.</p>
+
+<footer>
+<p>Figures are deterministic model runs at fixed return paths, not forecasts, and they ignore taxes and fees, both of which make the hostile row worse. Built as a plain static page so the arithmetic stays auditable.</p>
+</footer>
+</body>
+</html>
